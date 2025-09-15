@@ -1,0 +1,22 @@
+.head {
+  background-color: rgb(87, 24, 146);
+  height: 10vh;
+  padding: 10px;
+}
+.head .parent {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.head .parent .number {
+  background-color: rgb(43, 122, 207);
+  padding: 5px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+.head .parent .square {
+  background-color: rgb(43, 122, 207);
+  padding: 5px;
+  border-radius: 5px;
+  font-weight: 500;
+}/*# sourceMappingURL=Header.css.map */
